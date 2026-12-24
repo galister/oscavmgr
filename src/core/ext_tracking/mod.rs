@@ -83,6 +83,8 @@ impl ExtTracking {
             CombinedExpression::MouthX,
             CombinedExpression::SmileSadLeft,
             CombinedExpression::SmileSadRight,
+            CombinedExpression::TongueX,
+            CombinedExpression::TongueY,
         ];
         let default_unified = vec![
             UnifiedExpressions::CheekPuffLeft,
@@ -91,6 +93,12 @@ impl ExtTracking {
             UnifiedExpressions::EyeSquintRight,
             UnifiedExpressions::JawOpen,
             UnifiedExpressions::MouthClosed,
+            UnifiedExpressions::TongueOut,
+            UnifiedExpressions::TongueRoll,
+            UnifiedExpressions::NoseSneerLeft,
+            UnifiedExpressions::NoseSneerRight,
+            UnifiedExpressions::MouthDimpleLeft,
+            UnifiedExpressions::MouthDimpleRight,
         ];
 
         let mut params = Box::new(array::from_fn(|_| None));
