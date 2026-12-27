@@ -88,7 +88,7 @@ impl AvatarOsc {
         let ext_storage = ext_storage::ExtStorage::new();
         let ext_gogo = ext_gogo::ExtGogo::new();
         let ext_tracking = ext_tracking::ExtTracking::new(args.face);
-        let ext_oscjson = ext_oscjson::ExtOscJson::new();
+        let ext_oscjson = ext_oscjson::ExtOscJson::new(args.vrc_port);
         let oscquery = match oscquery::OscQueryAdvert::new(args.osc_port) {
             Ok(advert) => Some(advert),
             Err(e) => {
