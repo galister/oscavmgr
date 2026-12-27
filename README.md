@@ -6,6 +6,7 @@ Supported:
 
 - Quest Pro (eye + face)
 - Pico 4 Pro/Enterprise (eye + face)
+- Samsung Galaxy XR (eye + face)
 - HTC XR Elite (eye only)
 - Project Babble
 - EyeTrackVR
